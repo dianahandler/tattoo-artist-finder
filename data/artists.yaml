@@ -1,0 +1,66 @@
+# Austin tattoo artists. shop must match an id in shops.yaml,
+# and styles must match ids in styles.yaml.
+# specialties holds details that aren't styles.
+
+- id: johny_vasquez
+  name: Johny Vasquez
+  brand: Mommasboy Tattoo
+  shop: black_crown_studio
+  site_rank: 1
+  styles: [black_and_grey, realism, fine_line, blackwork]
+  specialties: custom lettering, portraits
+  website: https://www.mommasboytattoo.com
+  instagram: https://www.instagram.com/mommasboy_tattoo
+  booking: reserve a spot on his website
+
+- id: kat
+  name: Kat
+  shop: kattitude
+  site_rank: 2
+  styles: []
+  specialties: small, precise pieces with a delicate quality
+
+- id: cuzican
+  name: Cuzican
+  brand: Cuzican Tattoo
+  shop: null
+  site_rank: 3
+  styles: []
+  specialties: bold, graphic style
+
+- id: ab_garza
+  name: A.B. Garza
+  shop: black_crown_studio
+  site_rank: 4
+  styles: [black_and_grey, realism, blackwork]
+
+- id: the_suit_of_swords
+  name: The Suit of Swords
+  shop: black_crown_studio
+  styles: [blackwork]
+  website: https://thesuitofswords.com
+
+- id: sam
+  name: Sam
+  shop: bougie_bougie
+
+- id: rachel
+  name: Rachel
+  shop: the_serpent
+
+- id: annabelle_warren
+  name: Annabelle Warren
+  shop: electric_13
+
+- id: ty_pallotta
+  name: Ty Pallotta
+  shop: bluebonnet
+  instagram: https://www.instagram.com/tyatx
+
+- id: emma_sloan
+  name: Emma Sloan
+  shop: electric_siren
+
+- id: scott
+  name: Scott
+  shop: the_inkery

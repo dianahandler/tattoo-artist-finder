@@ -5,9 +5,9 @@
   name: Black Crown Studio
   status: open
   area: South Austin
-  address: null
+  address: 8534 S Congress Ave Ste B #220, Austin, TX 78745
   website: null
-  instagram: null
+  instagram: https://www.instagram.com/blackcrownstudios
   booking: appointment
   styles: [blackwork, realism, black_and_grey, fine_line, surrealism_custom]
 
@@ -29,7 +29,7 @@
   website: https://www.theserpentatx.com/
   instagram: null
   booking: online booking and consultations
-  styles: [illustrative]
+  styles: []
 
 - id: electric_13
   name: Electric 13 Tattoo
@@ -69,7 +69,7 @@
   website: https://www.kattitudetattoo.com/
   instagram: https://www.instagram.com/kattitude_studio
   booking: online booking; walk-ins by text or call
-  styles: [illustrative]
+  styles: []
 
 - id: the_inkery
   name: The Inkery

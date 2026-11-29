@@ -23,3 +23,9 @@
 - id: surrealism_custom
   name: Surrealism and custom
   description: Abstract, dreamlike compositions that blend realism and symbolism into one-of-a-kind pieces.
+- id: color
+  name: Color
+  description: Full-color work with saturated pigments, from bold, vivid designs to soft color gradients.
+- id: gothic
+  name: Gothic
+  description: Dark, dramatic imagery like skulls, ornate lettering and occult or Victorian motifs, usually in heavy black ink.
