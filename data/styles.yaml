@@ -1,0 +1,25 @@
+# The fixed list of style names. Artists and shops may only use these ids.
+- id: blackwork
+  name: Blackwork
+  description: Bold, high-contrast designs made only with black ink, often geometric, illustrative or symbolic.
+- id: black_and_grey
+  name: Black and grey
+  description: Diluted black ink for depth and contrast, often used for portraits, religious imagery or fine-line realism.
+- id: realism
+  name: Realism
+  description: Lifelike portraits and detailed scenes that rely on advanced shading and precision.
+- id: fine_line
+  name: Fine line
+  description: Minimal, delicate linework suited to subtle pieces and micro tattoos.
+- id: traditional
+  name: Traditional
+  description: Classic Americana with heavy outlines, vivid colors and timeless motifs.
+- id: neo_traditional
+  name: Neo-traditional
+  description: A modern take on American Traditional, with bold outlines, saturated color and more dynamic shading and detail.
+- id: cybersigilism
+  name: Cybersigilism
+  description: A futuristic style combining digital symbolism and abstract forms with the body's natural movement.
+- id: surrealism_custom
+  name: Surrealism and custom
+  description: Abstract, dreamlike compositions that blend realism and symbolism into one-of-a-kind pieces.

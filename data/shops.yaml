@@ -1,0 +1,90 @@
+# Austin tattoo shops. Only open shops appear in search results.
+# area is derived from the street address and ZIP code.
+
+- id: black_crown_studio
+  name: Black Crown Studio
+  status: open
+  area: South Austin
+  address: null
+  website: null
+  instagram: null
+  booking: appointment
+  styles: [blackwork, realism, black_and_grey, fine_line, surrealism_custom]
+
+- id: bougie_bougie
+  name: Bougie Bougie Tattoo Studio
+  status: open
+  area: South Austin
+  address: 520 E Oltorf St Ste B, Austin, TX 78704
+  website: https://www.bougiebougietattoo.com/
+  instagram: https://www.instagram.com/bougiebougietattoo/
+  booking: appointment, idea form or email; deposit required; walk-in spots announced on social media
+  styles: []
+
+- id: the_serpent
+  name: The Serpent Tattoo ATX
+  status: open
+  area: East Austin
+  address: 301 Chicon St Suite A-2, Austin, TX 78702
+  website: https://www.theserpentatx.com/
+  instagram: null
+  booking: online booking and consultations
+  styles: [illustrative]
+
+- id: electric_13
+  name: Electric 13 Tattoo
+  status: open
+  area: East Austin
+  address: 1618 E 6th St, Austin, TX 78702
+  website: https://electric13tattoo.com/
+  instagram: null
+  booking: null
+  styles: [color]
+
+- id: bluebonnet
+  name: Bluebonnet Tattoo
+  status: open
+  area: South Austin
+  address: 3008 Davis Ln Ste 210, Austin, TX 78745
+  website: https://www.bluebonnettattoo.com/
+  instagram: null
+  booking: contact form; walk-ins when artist availability permits
+  styles: [fine_line]
+
+- id: electric_siren
+  name: Electric Siren
+  status: open
+  area: East Austin
+  address: null   # site only says East 7th
+  website: https://electricsiren.tattoo/
+  instagram: https://www.instagram.com/electricsirentattoo/
+  booking: online booking
+  styles: []
+
+- id: kattitude
+  name: Kattitude Tattoo
+  status: open
+  area: East Austin
+  address: 500 San Marcos St Ste 101, Austin, TX 78702
+  website: https://www.kattitudetattoo.com/
+  instagram: https://www.instagram.com/kattitude_studio
+  booking: online booking; walk-ins by text or call
+  styles: [illustrative]
+
+- id: the_inkery
+  name: The Inkery
+  status: open
+  area: East Austin
+  address: 915 Shady Ln, Austin, TX
+  website: https://www.inkery.com/
+  instagram: https://www.instagram.com/theinkery
+  booking: contact the shop with your idea
+  styles: []
+
+- id: familiar_tattoo
+  name: Familiar Tattoo
+  status: closed
+
+- id: ancient_ink
+  name: Ancient Ink Tattoo
+  status: closed

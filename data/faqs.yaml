@@ -1,0 +1,21 @@
+- id: selection
+  question: How were the top tattoo shops in Austin selected?
+  answer: Selections are based on portfolio quality, client feedback, studio professionalism and overall reputation. See the Methodology page for full details.
+- id: appointments
+  question: Are these tattoo shops appointment-only?
+  answer: Most highly rated studios book by appointment so artists have time to design and prepare. A few take walk-ins, but booking ahead is generally the better choice.
+- id: popular_styles
+  question: What tattoo styles are most popular in Austin?
+  answer: Blackwork, realism, fine line and neo-traditional are among the most requested, though each studio has its own specialties.
+- id: cost
+  question: How much do tattoos cost in Austin?
+  answer: TO CONFIRM
+- id: vegan_ink
+  question: Do Austin studios use vegan-friendly ink?
+  answer: Many studios now offer vegan and cruelty-free inks. Confirm during your consultation.
+- id: preparation
+  question: How should I prepare for a tattoo appointment?
+  answer: Eat a meal beforehand, stay hydrated, avoid alcohol and wear comfortable clothing that exposes the area being tattooed.
+- id: aftercare
+  question: What is the aftercare process?
+  answer: Gently wash the tattoo, use a fragrance-free moisturizer, and avoid sun exposure and soaking for about two weeks. Follow your artist's specific instructions.
